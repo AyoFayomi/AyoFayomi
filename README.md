@@ -24,7 +24,7 @@ const ayomide: Developer = {
   title:      "Senior Frontend Engineer | UI Technical Lead",
   location:   "Lagos, Nigeria 🇳🇬 — Open to Remote / Relocation",
   experience: "4+ years building enterprise-scale React/TypeScript applications",
-  impact:     "Co-architected platforms that processed 40M+ user registrations",
+  impact:     "Led frontend delivery on platforms processing 30M+ registrations",
   strengths:  ["UI Architecture", "State Management", "PWA", "Performance Engineering"],
   aiTools:    ["Claude", "Cursor", "GitHub Copilot"],
   contact:    "ayofayomi.m@gmail.com",
@@ -39,9 +39,9 @@ const ayomide: Developer = {
 | 🏅 Achievement | 📌 Detail |
 |---|---|
 | **MTN Unique Contributor Award** | Recognised for engineering excellence, technical leadership & business impact |
-| **40M+ Users Served** | Co-architected two Class A enterprise platforms at MTN Nigeria |
+| **30M+ Users Served** | led frontend delivery across two Class A enterprise platforms |
 | **70%+ Performance Gain** | Reduced registration flow from 20 mins → under 6 mins via code splitting & lazy loading |
-| **120% Efficiency Improvement** | Delivered Single Service Portal for 30,000+ nationwide agents |
+| **30,000+ agents nationwide** | Single Service Portal, MTN Product of the Year 2024 |
 | **2× Hackathon Winner** | Blockchain-based DeFi waste-management platform (DFM Lab) |
 
 ---
